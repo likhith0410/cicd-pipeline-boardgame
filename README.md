@@ -1,30 +1,30 @@
-# 🚀 Complete DevOps CI/CD Pipeline - Board Game Application
+# 🚀 Production-Grade DevOps CI/CD Pipeline — Board Game App
 
-[![Project Status](https://img.shields.io/badge/Status-Production%20Ready-success)](https://github.com/Tejas1024/Boardgame)
-[![Pipeline](https://img.shields.io/badge/Pipeline-13%20Stages-blue)](https://github.com/Tejas1024/Boardgame)
-[![Kubernetes](https://img.shields.io/badge/Deployment-Kubernetes-326CE5?logo=kubernetes)](https://github.com/Tejas1024/Boardgame)
-[![Docker](https://img.shields.io/badge/Docker-Available-2496ED?logo=docker)](https://hub.docker.com/r/tejas1024/boardgame)
+[![Project Status](https://img.shields.io/badge/Status-Production%20Ready-success)](https://github.com/likhith0410/cicd-pipeline-boardgame)
+[![Pipeline](https://img.shields.io/badge/Pipeline-13%20Stages-blue)](https://github.com/likhith0410/cicd-pipeline-boardgame)
+[![Kubernetes](https://img.shields.io/badge/Deployment-Kubernetes-326CE5?logo=kubernetes)](https://github.com/likhith0410/cicd-pipeline-boardgame)
+[![Docker](https://img.shields.io/badge/Docker-Available-2496ED?logo=docker)](https://hub.docker.com/r/likhith0024/boardgame)
 
-> **A complete end-to-end DevOps CI/CD pipeline built from scratch, demonstrating production-grade practices with AWS, Jenkins, Docker, Kubernetes, and comprehensive monitoring.**
+> **An end-to-end DevOps CI/CD pipeline built from scratch using Jenkins, Docker, Kubernetes, and AWS — implementing production-grade security scanning, artifact management, and real-time monitoring.**
 
 ---
 
-## 🎯 Why This Project Matters
+## 🎯 Why I Built This
 
-**Real-world scenario:** A team needs to deploy code changes 10x/day with zero downtime, comprehensive security scanning, and full observability. This pipeline makes it possible.
+**The problem I wanted to solve:** Most teams deploy code manually — slow, error-prone, and inconsistent. I wanted to build a system that automates the entire delivery process with zero manual steps, built-in security, and full observability.
 
-**Built from scratch, demonstrating:**
-- How to go from manual deployments to fully automated CI/CD
-- Industry-standard DevOps practices used by companies like Netflix, Amazon, Uber
-- Production-grade security, monitoring, and deployment strategies
+**What this project demonstrates:**
+- Going from a code commit to a live Kubernetes deployment in under 12 minutes
+- Industry-standard DevOps practices used by teams at scale
+- Security-first thinking with dual vulnerability scanning at every stage
 
 ## 📊 Project At A Glance
 
 | What It Does | Technologies | Key Metrics |
 |--------------|--------------|-------------|
-| Automates entire software delivery lifecycle | 15+ DevOps tools integrated | 13-stage pipeline |
-| From code commit to production in 8-12 min | AWS, Kubernetes, Docker, Jenkins | 100% automated |
-| Built-in security scanning & monitoring | Trivy, Prometheus, Grafana | Zero manual steps |
+| Automates full software delivery lifecycle | 15+ DevOps tools | 13-stage pipeline |
+| Code commit to production in 8–12 min | AWS, Kubernetes, Docker, Jenkins | 100% automated |
+| Security scanning + monitoring built-in | Trivy, Prometheus, Grafana | Zero manual steps |
 
 ## 📋 Table of Contents
 
@@ -44,20 +44,19 @@
 
 ## 🎯 Overview
 
-This project showcases a **production-ready CI/CD pipeline** for a Java Spring Boot Board Game application, implementing industry-standard DevOps practices from infrastructure provisioning to production deployment and monitoring.
+This project implements a **production-ready CI/CD pipeline** for a Java Spring Boot Board Game application. Every stage — from infrastructure provisioning to deployment and monitoring — is automated and documented with real screenshots from my own AWS environment.
 
+---
 
 ## 📸 Visual Journey (Screenshots)
 
- 
- 
 **Jenkins Tools Configuration**
 ![Tools Configuration](screenshots/phase6-tools-configured.png)
 *JDK 17, Maven, and SonarQube Scanner configured*
 
 ---
 
-### Phase 7-11: Pipeline Development
+### Pipeline Development
 
 **First 3-Stage Pipeline**
 ![First Pipeline](screenshots/phase7-stage-view.png)
@@ -81,7 +80,7 @@ This project showcases a **production-ready CI/CD pipeline** for a Java Spring B
 
 ---
 
-### Phase 14-16: Containerization
+### Containerization
 
 **Docker Tool Configuration**
 ![Docker Tool Setup](screenshots/phase14-docker-tool-config.png)
@@ -97,7 +96,7 @@ This project showcases a **production-ready CI/CD pipeline** for a Java Spring B
 
 ---
 
-### Phase 17-20: Kubernetes Deployment
+### Kubernetes Deployment
 
 **AWS CLI Configuration**
 ![AWS CLI Config](screenshots/phase19-aws-cli-config.png)
@@ -121,7 +120,7 @@ This project showcases a **production-ready CI/CD pipeline** for a Java Spring B
 
 ---
 
-### Phase 21-25: Automation & Monitoring
+### Automation & Monitoring
 
 **GitHub Webhook Configuration**
 ![GitHub Webhook](screenshots/phase21-github-webhook.png)
@@ -145,9 +144,10 @@ This project showcases a **production-ready CI/CD pipeline** for a Java Spring B
 
 **Complete Production Pipeline**
 ![Complete Pipeline](screenshots/phase25-complete-pipeline.png)
-*All 13 stages of production-ready pipeline*
+*All 13 stages of the production-ready pipeline*
 
 ---
+
 ### 📊 Project Statistics
 
 | Metric | Value |
@@ -156,20 +156,20 @@ This project showcases a **production-ready CI/CD pipeline** for a Java Spring B
 | **Pipeline Stages** | 13 |
 | **Technologies Used** | 15+ |
 | **AWS Resources** | 7 EC2 instances |
-| **Build Time** | 8-12 minutes |
+| **Build Time** | 8–12 minutes |
 | **Deployment Target** | Kubernetes (EKS) |
 | **Monitoring Stack** | Prometheus + Grafana |
 
 ### 🎓 What This Demonstrates
 
-✅ **Infrastructure as Code** - Automated AWS provisioning with Terraform  
-✅ **Configuration Management** - Ansible for multi-server automation  
-✅ **Continuous Integration** - Automated build, test, and quality checks  
-✅ **Security First** - Dual vulnerability scanning (filesystem + container)  
-✅ **Containerization** - Docker images with multi-tag versioning  
-✅ **Cloud Native Deployment** - Kubernetes on AWS EKS  
-✅ **Monitoring & Observability** - Real-time metrics with Prometheus/Grafana  
-✅ **Automation** - GitHub webhooks + email notifications  
+✅ **Infrastructure as Code** — Automated AWS provisioning with Terraform
+✅ **Configuration Management** — Ansible for multi-server automation
+✅ **Continuous Integration** — Automated build, test, and quality checks
+✅ **Security First** — Dual vulnerability scanning (filesystem + container image)
+✅ **Containerization** — Docker images with multi-tag versioning
+✅ **Cloud Native Deployment** — Kubernetes on AWS EKS
+✅ **Monitoring & Observability** — Real-time metrics with Prometheus and Grafana
+✅ **Full Automation** — GitHub webhooks triggering end-to-end pipeline
 
 ---
 
@@ -233,47 +233,45 @@ This project showcases a **production-ready CI/CD pipeline** for a Java Spring B
 ## 💻 Technology Stack
 
 ### Infrastructure & Cloud
-- **AWS EC2** - Cloud compute instances
-- **Terraform** - Infrastructure as Code
-- **Ansible** - Configuration management automation
+- **AWS EC2** — Cloud compute instances (7 servers)
+- **Terraform** — Infrastructure as Code for automated provisioning
+- **Ansible** — Configuration management across multiple servers
 
 ### CI/CD Pipeline
-- **Jenkins** - Automation server (13-stage pipeline)
-- **GitHub** - Source code repository
-- **GitHub Webhooks** - Automated build triggers
+- **Jenkins** — Core automation server running the 13-stage pipeline
+- **GitHub** — Source code management
+- **GitHub Webhooks** — Trigger builds automatically on every push
 
-### Build & Quality Tools
-- **Maven** - Java build tool
-- **JDK 17** - Java Development Kit
-- **JUnit** - Unit testing framework
-- **SonarQube** - Code quality analysis
+### Build & Quality
+- **Maven** — Java build and dependency management
+- **JDK 17** — Java Development Kit
+- **JUnit** — Automated unit testing
+- **SonarQube** — Static code analysis and quality gates
 
 ### Security
-- **Trivy** - Vulnerability scanner (filesystem + images)
-- **AWS IAM** - Identity and access management
+- **Trivy** — Vulnerability scanning at both filesystem and image level
+- **AWS IAM** — Least-privilege access management
 
 ### Containerization
-- **Docker** - Container runtime
-- **DockerHub** - Container registry
-- **Dockerfile** - Multi-stage builds
+- **Docker** — Container runtime and image building
+- **DockerHub** — Container image registry (`likhith0024/boardgame`)
+- **Dockerfile** — Multi-stage build configuration
 
 ### Orchestration
-- **Kubernetes** - Container orchestration
-- **AWS EKS** - Managed Kubernetes service
-- **kubectl** - Kubernetes CLI
-- **eksctl** - EKS cluster management
+- **Kubernetes** — Container orchestration
+- **AWS EKS** — Managed Kubernetes on AWS (us-west-2)
+- **kubectl / eksctl** — Kubernetes management CLIs
 
 ### Artifact Management
-- **Nexus Repository** - Maven artifact storage
+- **Nexus Repository** — Centralized Maven artifact storage
 
 ### Monitoring
-- **Prometheus** - Metrics collection
-- **Grafana** - Visualization dashboards
-- **Blackbox Exporter** - HTTP endpoint monitoring
+- **Prometheus** — Metrics collection (15s scrape interval)
+- **Grafana** — Visualization dashboards
+- **Blackbox Exporter** — HTTP endpoint health monitoring
 
 ### Notifications
-- **Extended Email Plugin** - Jenkins email notifications
-- **SMTP** - Email delivery
+- **Jenkins Extended Email Plugin** — HTML build result emails via SMTP
 
 ---
 
@@ -281,93 +279,79 @@ This project showcases a **production-ready CI/CD pipeline** for a Java Spring B
 
 | Stage | Tool | Purpose | Duration |
 |-------|------|---------|----------|
-| **1. Clone Repository** | Git | Download latest source code | ~10s |
+| **1. Clone Repository** | Git | Pull latest source code | ~10s |
 | **2. Compile** | Maven | Compile Java source files | ~30s |
-| **3. Test** | Maven + JUnit | Execute unit tests | ~45s |
-| **4. Code Quality** | SonarQube | Analyze code quality & bugs | ~1m |
+| **3. Test** | Maven + JUnit | Run unit tests | ~45s |
+| **4. Code Quality** | SonarQube | Analyze code quality | ~1m |
 | **5. FS Security Scan** | Trivy | Scan files for vulnerabilities | ~1m |
-| **6. Publish FS Report** | HTML Publisher | Display security report | ~5s |
-| **7. Package** | Maven | Create JAR artifact | ~30s |
+| **6. Publish FS Report** | HTML Publisher | Display scan results in Jenkins | ~5s |
+| **7. Package** | Maven | Build JAR artifact | ~30s |
 | **8. Deploy to Nexus** | Maven | Upload artifact to repository | ~20s |
 | **9. Build Docker Image** | Docker | Containerize application | ~2m |
-| **10. Image Security Scan** | Trivy | Scan container for vulnerabilities | ~1m |
-| **11. Publish Image Report** | HTML Publisher | Display image security report | ~5s |
-| **12. Push to DockerHub** | Docker | Upload image to registry | ~1m |
+| **10. Image Security Scan** | Trivy | Scan container image | ~1m |
+| **11. Publish Image Report** | HTML Publisher | Display image scan results | ~5s |
+| **12. Push to DockerHub** | Docker | Publish image to registry | ~1m |
 | **13. Deploy to EKS** | kubectl | Deploy to Kubernetes cluster | ~30s |
 
-**Total Pipeline Duration:** ~8-12 minutes
+**Total Pipeline Duration:** ~8–12 minutes
 
+---
 
 ## ✨ Key Features
 
 ### 🔒 Security
-- **Dual Security Scanning**: Filesystem + Container image vulnerability detection
-- **Trivy Integration**: CVE detection with severity levels (CRITICAL, HIGH, MEDIUM, LOW)
-- **HTML Security Reports**: Easy-to-read vulnerability reports in Jenkins
-- **IAM Policies**: Least-privilege access for AWS resources
-- **Secure Credentials**: Jenkins credential store for sensitive data
+- Dual-layer scanning: filesystem scan before packaging + image scan before deployment
+- Trivy detects CVEs with severity levels (CRITICAL, HIGH, MEDIUM, LOW)
+- HTML reports embedded directly in Jenkins for easy review
+- Jenkins credential store used for all sensitive values — nothing hardcoded
 
 ### 🚀 Automation
-- **GitHub Webhooks**: Auto-trigger builds on code push
-- **Email Notifications**: Success/failure alerts with build details
-- **Automated Testing**: Unit tests run on every build
-- **Quality Gates**: SonarQube analysis blocks poor code
-- **One-Click Deployment**: Full pipeline from commit to production
+- GitHub Webhooks trigger builds on every push — no manual intervention
+- SonarQube quality gates block poor-quality code from moving forward
+- Email notifications on build success and failure with full HTML reports
+- End-to-end: push code → tests → quality check → security scan → deploy
 
 ### 📦 Artifact Management
-- **Version Control**: SNAPSHOT and RELEASE versioning in Nexus
-- **Docker Multi-Tagging**: `latest` + build number tags
-- **Artifact History**: Access any previous build's artifacts
-- **Centralized Storage**: Nexus for JARs, DockerHub for images
+- Nexus stores SNAPSHOT and RELEASE JARs with version history
+- Docker images tagged with both `latest` and build number
+- Any previous build's artifact can be retrieved at any time
 
 ### ☸️ Cloud Native
-- **Kubernetes Deployment**: 2-replica pods with auto-healing
-- **LoadBalancer Service**: External access via AWS ELB
-- **High Availability**: Multi-AZ deployment (us-west-2a, us-west-2b)
-- **Scalable Infrastructure**: Can scale to meet demand
-- **Rolling Updates**: Zero-downtime deployments
+- 2-replica Kubernetes pods with auto-healing on EKS
+- AWS LoadBalancer for external traffic routing
+- Multi-AZ deployment across us-west-2a and us-west-2b
+- Zero-downtime rolling updates
 
 ### 📊 Monitoring
-- **Prometheus**: Metrics collection every 15 seconds
-- **Grafana Dashboards**: Visual representation of system health
-- **Blackbox Exporter**: HTTP endpoint health checks
-- **Real-Time Alerts**: Immediate notification of issues
-- **Historical Data**: Trend analysis and capacity planning
+- Prometheus scrapes metrics every 15 seconds
+- Grafana dashboards for real-time system health visibility
+- Blackbox Exporter monitors HTTP endpoint availability
+- Historical data retained for trend analysis
 
 ---
 
 ## 🛠️ Challenges & Solutions
 
-### Infrastructure Challenges
+### Infrastructure
 
-#### ❌ **Challenge 1: WSL Filesystem Issues**
+#### ❌ Challenge 1: WSL Filesystem Issues
 **Problem:** AWS CLI installation failed in `/mnt/c` (Windows mount)
-```bash
-# Failed approach
-cd /mnt/c/Users/username
-sudo ./aws/install
-# Error: Python execution failed
-```
 
-**✅ Solution:** Always work in Linux filesystem
+**✅ Solution:** Work in Linux home directory
 ```bash
-cd ~  # Linux home directory
+cd ~
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o awscliv2.zip
 unzip awscliv2.zip
 sudo ./aws/install
 ```
-**Lesson Learned:** WSL has two filesystems - use `~` (Linux) for DevOps tools, not `/mnt/c` (Windows).
+**Lesson:** WSL has two filesystems — always use `~` for DevOps tooling, not `/mnt/c`.
 
 ---
 
-#### ❌ **Challenge 2: Hardcoded AMI IDs Failing**
-**Problem:** Terraform couldn't find AMI
-```bash
-terraform apply
-# Error: collecting instance settings: couldn't find resource
-```
+#### ❌ Challenge 2: Hardcoded AMI IDs Failing
+**Problem:** Terraform couldn't find AMI after region change.
 
-**✅ Solution:** Use dynamic AMI lookup
+**✅ Solution:** Dynamic AMI lookup
 ```hcl
 data "aws_ami" "ubuntu" {
   most_recent = true
@@ -375,316 +359,213 @@ data "aws_ami" "ubuntu" {
     name   = "name"
     values = ["ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-*"]
   }
-  owners = ["099720109477"] # Canonical
-}
-
-resource "aws_instance" "ins-01" {
-  ami = data.aws_ami.ubuntu.id
+  owners = ["099720109477"]
 }
 ```
-**Lesson Learned:** Never hardcode AMI IDs - they're region-specific and get deprecated.
+**Lesson:** AMI IDs are region-specific and get deprecated. Always use dynamic lookup.
 
 ---
 
-#### ❌ **Challenge 3: SSH Connection Timeout**
-**Problem:** Couldn't connect to EC2 instance
-```bash
-ssh -i key.pem ubuntu@IP
-# ssh: connect to host port 22: Connection timed out
-```
+#### ❌ Challenge 3: SSH Connection Timeout
+**Problem:** Couldn't SSH into EC2 instance despite correct key.
 
-**✅ Solution:** Add SSH rule to Security Group
-- AWS Console → EC2 → Security Groups
-- Add Inbound Rule: Type=SSH, Port=22, Source=0.0.0.0/0
+**✅ Solution:** Add SSH inbound rule to Security Group (Port 22, 0.0.0.0/0)
 
-**Lesson Learned:** No matter how correct your SSH key is, without port 22 open, connection will timeout.
+**Lesson:** A correct key means nothing if port 22 is blocked at the security group level.
 
 ---
 
-### Configuration Management Challenges
+### Configuration Management
 
-#### ❌ **Challenge 4: Ansible Permission Denied**
-**Problem:** Private key not accessible by Ansible
-```bash
-ansible servers -i inventory -m ping
-# Permission denied (publickey)
-```
+#### ❌ Challenge 4: Ansible Permission Denied
+**Problem:** Private key inaccessible by Ansible.
 
-**✅ Solution:** Securely copy SSH key using `scp`
+**✅ Solution:**
 ```bash
-# From local machine
 scp -i key.pem key.pem ubuntu@ANSIBLE-IP:/home/ubuntu/
-# On Ansible server
 chmod 400 key.pem
 ```
-**Lesson Learned:** Never manually copy-paste private keys. Use `scp` for secure file transfer.
+**Lesson:** Use `scp` to transfer keys — never copy-paste private key content manually.
 
 ---
 
-### Jenkins & Build Challenges
+### Jenkins & Build
 
-#### ❌ **Challenge 5: Wrong Java Version Cached**
-**Problem:** Jenkins tool "jdk-17" was actually Java 8
-```bash
-java -version
-# openjdk version "1.8.0_472"
-```
+#### ❌ Challenge 5: Wrong Java Version Cached
+**Problem:** Jenkins tool named `jdk-17` was actually running Java 8.
 
-**✅ Solution:** Delete and recreate JDK configuration
-1. Jenkins → Tools → Delete existing jdk-17
-2. Add new JDK → Install from adoptium.net
-3. Name: `jdk-17`, Version: `jdk-17.x (latest)`
-4. Leave JAVA_HOME empty (Jenkins manages it)
+**✅ Solution:** Delete and recreate the JDK config in Jenkins → Tools, pull fresh from Adoptium.
 
-**Lesson Learned:** Jenkins tool names don't guarantee versions. Always verify with test pipeline.
+**Lesson:** Jenkins tool names don't guarantee versions. Always verify with a test pipeline stage.
 
 ---
 
-#### ❌ **Challenge 6: Maven Compiler Target Mismatch**
-**Problem:** Maven compile error
-```bash
-mvn compile
-# Fatal error compiling: invalid target release: 11
-```
+#### ❌ Challenge 6: Maven Compiler Target Mismatch
+**Problem:** `invalid target release: 11` during Maven compile.
 
-**✅ Solution:** Force JAVA_HOME in pipeline
+**✅ Solution:** Set JAVA_HOME explicitly in Jenkinsfile
 ```groovy
 environment {
     JAVA_HOME = tool(name: 'jdk-17', type: 'hudson.model.JDK')
     PATH = "${JAVA_HOME}/bin:${env.PATH}"
 }
 ```
-**Lesson Learned:** Maven uses `JAVA_HOME`, not just Jenkins tool selection. Set it explicitly.
+**Lesson:** Maven reads `JAVA_HOME`, not Jenkins tool selection. Always set it explicitly.
 
 ---
 
-### SonarQube Challenges
+### SonarQube
 
-#### ❌ **Challenge 7: SonarQube Container Crashes**
-**Problem:** Container immediately stopped
-```bash
-docker logs sonarqube
-# Elasticsearch bootstrap checks failed
-```
+#### ❌ Challenge 7: Container Crashes on Start
+**Problem:** `Elasticsearch bootstrap checks failed`
 
-**✅ Solution:** Increase kernel parameter
+**✅ Solution:**
 ```bash
 sudo sysctl -w vm.max_map_count=262144
 echo "vm.max_map_count=262144" | sudo tee -a /etc/sysctl.conf
-sudo sysctl -p
 ```
-**Lesson Learned:** SonarQube requires this kernel setting on all Linux systems. It's mandatory.
+**Lesson:** SonarQube requires this kernel setting on every Linux host. Non-negotiable.
 
 ---
 
-#### ❌ **Challenge 8: Insufficient RAM**
-**Problem:** SonarQube kept stopping on t2.micro
-```bash
-docker logs sonarqube
-# Process[ElasticSearch] exited with value 143
-```
+#### ❌ Challenge 8: SonarQube Keeps Stopping
+**Problem:** Exiting with code 143 on t2.micro.
 
-**✅ Solution:** Upgraded to t2.medium (4GB RAM)
-
-**Lesson Learned:** SonarQube minimum requirement is ~4GB RAM. Don't use t2.micro/small.
+**✅ Solution:** Upgraded to t2.medium (minimum 4GB RAM required for SonarQube).
 
 ---
 
-### Nexus Challenges
+### Nexus
 
-#### ❌ **Challenge 9: Resource Contention**
-**Problem:** Both SonarQube and Nexus crashing on same server
-```bash
-docker ps -a
-# sonarqube   Exited (255)
-# nexus       Exited (255)
-```
+#### ❌ Challenge 9: Resource Contention
+**Problem:** SonarQube and Nexus crashing each other on the same server.
 
-**✅ Solution:** Separated to different EC2 instances
-- Server 1: SonarQube only
-- Server 2: Nexus only
-
-**Lesson Learned:** SonarQube and Nexus should run on separate hosts to avoid resource contention.
+**✅ Solution:** Moved to separate EC2 instances — one for SonarQube, one for Nexus.
 
 ---
 
-#### ❌ **Challenge 10: Duplicate pom.xml Configuration**
-**Problem:** Maven deployment failing
+#### ❌ Challenge 10: Maven Deployment Failing
+**Problem:** Duplicate/malformed `pom.xml` distributionManagement config.
+
+**✅ Solution:**
 ```xml
 <distributionManagement>
-    <repository>
-        <url>http://<http://13.127.109.29:8081/...</url>
-```
-
-**✅ Solution:** Cleaned up pom.xml
-```xml
-<distributionManagement>
-    <repository>
-        <id>maven-releases</id>
-        <url>http://13.127.109.29:8081/repository/maven-releases/</url>
-    </repository>
-    <snapshotRepository>
-        <id>maven-snapshots</id>
-        <url>http://13.127.109.29:8081/repository/maven-snapshots/</url>
-    </snapshotRepository>
+  <repository>
+    <id>maven-releases</id>
+    <url>http://<NEXUS-IP>:8081/repository/maven-releases/</url>
+  </repository>
+  <snapshotRepository>
+    <id>maven-snapshots</id>
+    <url>http://<NEXUS-IP>:8081/repository/maven-snapshots/</url>
+  </snapshotRepository>
 </distributionManagement>
 ```
-**Lesson Learned:** Maven `<id>` in settings.xml must match `<id>` in pom.xml exactly.
+**Lesson:** The `<id>` in `settings.xml` must exactly match the `<id>` in `pom.xml`.
 
 ---
 
-### Docker Challenges
+### Docker
 
-#### ❌ **Challenge 11: DockerHub Username Confusion**
-**Problem:** Access denied when pushing images
-```
-denied: requested access to the resource is denied
-```
+#### ❌ Challenge 11: Access Denied Pushing to DockerHub
+**Problem:** Image tag username didn't match login credentials.
 
-**✅ Solution:** Matched Docker login username with image tag
+**✅ Solution:**
 ```groovy
 environment {
-    DOCKER_IMAGE = "tejas0010/boardgame"  // Must match login username
+    DOCKER_IMAGE = "likhith0024/boardgame"
 }
 ```
-**Lesson Learned:** Docker username must match exactly across login, image naming, and credentials.
+**Lesson:** Docker username must be consistent across login, image naming, and Jenkins credentials.
 
 ---
 
-#### ❌ **Challenge 12: Docker Socket Permission**
-**Problem:** Permission denied on Docker commands
-```bash
-docker ps
-# permission denied while trying to connect to Docker daemon socket
-```
+#### ❌ Challenge 12: Docker Socket Permission Denied
+**Problem:** Jenkins couldn't run Docker commands.
 
-**✅ Solution:** Add user to docker group
+**✅ Solution:**
 ```bash
 sudo usermod -aG docker ubuntu
-newgrp docker
-sudo chmod 666 /var/run/docker.sock  # For Jenkins
+sudo chmod 666 /var/run/docker.sock
+sudo systemctl restart jenkins
 ```
-**Lesson Learned:** By default, only root can access Docker. Add users to `docker` group.
 
 ---
 
-### Kubernetes Challenges
+### Kubernetes
 
-#### ❌ **Challenge 13: AWS CLI Not Found in Pipeline**
-**Problem:** EKS deployment stage failed
-```
-aws: not found
-```
-
-**✅ Solution:** Install AWS CLI on Jenkins server
+#### ❌ Challenge 13: AWS CLI Not Found in Pipeline
+**✅ Solution:**
 ```bash
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o awscliv2.zip
 unzip awscliv2.zip
 sudo ./aws/install
 sudo systemctl restart jenkins
 ```
-**Lesson Learned:** Jenkins can only run commands installed on the machine.
 
 ---
 
-#### ❌ **Challenge 14: kubectl Command Not Found**
-**Problem:** Kubernetes commands failing
-```
-kubectl: not found
-```
-
-**✅ Solution:** Install kubectl binary
+#### ❌ Challenge 14: kubectl Not Found
+**✅ Solution:**
 ```bash
 curl -LO "https://dl.k8s.io/release/$(curl -Ls https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
 chmod +x kubectl
 sudo mv kubectl /usr/local/bin/
-sudo systemctl restart jenkins
 ```
-**Lesson Learned:** CLI tools must be installed on Jenkins server and available in PATH.
 
 ---
 
-### Email & Monitoring Challenges
+### Monitoring & Email
 
-#### ❌ **Challenge 15: Gmail SMTP Authentication Failures**
-**Problem:** Multiple email errors
-```
-java.net.ConnectException: Connection refused
-530-5.7.0 Authentication Required
-```
-
-**✅ Solution:** Use Gmail App Password
-1. Enable 2-Step Verification in Google Account
-2. Generate App Password (Security → App passwords)
-3. Configure BOTH Extended Email AND E-mail Notification in Jenkins
-4. Use app password (not regular password)
-
-**Lesson Learned:** Gmail blocks normal passwords for security. App Password is mandatory.
+#### ❌ Challenge 15: Gmail SMTP Authentication Failures
+**✅ Solution:** Generate a Gmail App Password (Security → 2FA → App Passwords) and use it in Jenkins — never your regular Gmail password.
 
 ---
 
-#### ❌ **Challenge 16: Prometheus YAML Indentation Error**
-**Problem:** Prometheus refusing to start
-```
-err="parsing YAML file prometheus.yml: yaml: line 29: did not find expected key"
-```
-
-**✅ Solution:** Fixed indentation (2 spaces per level)
+#### ❌ Challenge 16: Prometheus YAML Indentation Error
+**✅ Solution:** Fixed to strict 2-space indentation. YAML does not allow tabs.
 ```yaml
 scrape_configs:
   - job_name: 'prometheus'
     static_configs:
       - targets: ['localhost:9090']
-  
-  - job_name: 'blackbox'
-    metrics_path: /probe
-    params:
-      module: [http_2xx]
 ```
-**Lesson Learned:** YAML requires exact indentation. Never use tabs.
 
 ---
 
-### Cost Management Challenge
+### Cost Management
 
-#### ❌ **Challenge 17: Unexpected AWS Costs**
-**Problem:** Costs continued even after stopping instances
-
-**✅ Solution:** Complete cleanup order
-1. Delete EKS cluster (`eksctl delete cluster`)
+#### ❌ Challenge 17: AWS Costs Continuing After Stopping Instances
+**✅ Solution — correct teardown order:**
+1. `eksctl delete cluster`
 2. Terminate EC2 instances
-3. Delete NAT Gateway (expensive!)
+3. Delete NAT Gateway (most expensive forgotten resource)
 4. Release Elastic IPs
-5. Delete Load Balancers
-6. Delete Target Groups
-7. Clean Security Groups
-8. Delete VPC (optional)
+5. Delete Load Balancers and Target Groups
+6. Clean Security Groups
+7. Delete VPC
 
-**Lesson Learned:** Stopped ≠ Terminated. NAT Gateway is one of the most expensive forgotten resources.
+**Lesson:** Stopped ≠ Terminated. NAT Gateway keeps billing even when instances are stopped.
 
 ---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-
 - AWS Account with billing enabled
 - GitHub account
-- Basic Linux command line knowledge
-- Patience and willingness to learn!
+- Basic Linux CLI knowledge
 
 ### Quick Setup
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Tejas1024/Boardgame.git
-cd Boardgame
+git clone https://github.com/likhith0410/cicd-pipeline-boardgame.git
+cd cicd-pipeline-boardgame
 ```
 
 2. **Configure AWS CLI**
 ```bash
 aws configure
-# Enter Access Key ID and Secret Access Key
 ```
 
 3. **Deploy Infrastructure**
@@ -695,159 +576,74 @@ terraform plan
 terraform apply
 ```
 
-4. **Follow the documented phases** (1-25) in sequence
-
-### Detailed Setup Guide
-
-Comprehensive phase-by-phase guide available in:
-- [Phase 01-05 Documentation](Phase01-05.md)
-- [Phase 06 Documentation](Phase06.md)
-- [Phase 07 Documentation](Phase07.md)
-- [Phase 08 Documentation](Phase08.md)
-- [Phase 09 Documentation](Phase09.md)
-- [Phase 10 Documentation](Phase10.md)
-- [Phase 11-13 Documentation](Phase11-13.md)
-- [Phase 14-18 Documentation](Phase14-18.md)
-- [Phase 19-25 Documentation](Phase19-25.md)
-- [Issues & Solutions](Issues.md)
+4. Follow the phase-by-phase documentation in sequence (Phase01 → Phase25)
 
 ---
 
 ## 📊 Monitoring & Observability
 
-### Prometheus Metrics
-- **Endpoint:** `http://<prometheus-ip>:9090`
+### Prometheus
 - **Scrape Interval:** 15 seconds
 - **Retention:** 15 days
-- **Targets:**
-  - Prometheus itself (self-monitoring)
-  - Application via Blackbox Exporter
-  - Kubernetes API server
+- **Targets:** Prometheus self-monitoring, application via Blackbox Exporter, Kubernetes API
 
-### Grafana Dashboards
-- **Endpoint:** `http://<grafana-ip>:3000`
-- **Default Credentials:** admin/admin (change on first login)
-- **Dashboards:**
-  - Blackbox Exporter Dashboard (ID: 7587)
-  - Application HTTP response times
-  - Target availability (UP/DOWN status)
-  - Response code distribution
+### Grafana
+- **Dashboard Used:** Blackbox Exporter Dashboard (ID: 7587)
+- **Tracks:** HTTP response times, target availability, response code distribution
 
 ### Blackbox Exporter
-- **Endpoint:** `http://<blackbox-ip>:9115`
-- **Checks:**
-  - HTTP 200 response verification
-  - Response time tracking
-  - SSL certificate expiration
-  - DNS resolution time
+- HTTP 200 verification, response time tracking, SSL expiry, DNS resolution time
 
 ### Email Alerts
-- **Trigger Events:**
-  - Build success/failure
-  - Deployment completion
-  - Security scan results
-- **Recipients:** Configurable in Jenkins pipeline
-- **Format:** HTML emails with build details and links
+- Triggered on: build success/failure, deployment completion, security scan results
+- Format: HTML emails with full build details and links
 
 ---
 
 ## 🎓 Lessons Learned
 
-### Technical Insights
-
-1. **Infrastructure as Code is Essential**
-   - Manual setup is error-prone and not reproducible
-   - Terraform state management is critical
-   - Always use version control for infrastructure code
-
-2. **Security Should Be Automated**
-   - Manual security checks don't scale
-   - Trivy catches vulnerabilities early
-   - Dual scanning (FS + Image) provides comprehensive coverage
-
-3. **Kubernetes Simplifies Operations**
-   - Self-healing reduces downtime
-   - Declarative configuration is easier to manage
-   - EKS handles control plane complexity
-
-4. **Monitoring is Not Optional**
-   - Without metrics, you're flying blind
-   - Prometheus + Grafana provide powerful insights
-   - Proactive monitoring prevents reactive firefighting
-
-5. **Documentation Saves Time**
-   - Detailed docs help future troubleshooting
-   - Screenshots prove what was accomplished
-   - Error logs are valuable learning resources
-
-### Best Practices Discovered
-
-✅ **Always use dynamic AMI lookups** (never hardcode)  
-✅ **Separate resource-intensive services** (SonarQube, Nexus on different servers)  
-✅ **Test tools in isolation** before integrating into pipeline  
-✅ **Use meaningful naming conventions** (tool names, credentials, etc.)  
-✅ **Implement proper error handling** in pipeline stages  
-✅ **Keep credentials out of code** (use Jenkins credential store)  
-✅ **Monitor resource usage** to avoid cost surprises  
-✅ **Document every challenge** for future reference  
+1. **Infrastructure as Code saves hours** — manual setup is not reproducible and breaks under pressure
+2. **Security scanning must be automated** — manual checks don't scale across multiple daily deployments
+3. **Kubernetes self-healing is real** — crashed pods recovered automatically during testing with zero manual action
+4. **Set up monitoring early** — would have debugged issues much faster with metrics from day one
+5. **Document every failure** — the Challenges section above came from real errors hit and solved during this build
 
 ### What I'd Do Differently
-
-1. **Start with monitoring earlier** - Would have helped debug issues faster
-2. **Use Helm charts** - Kubernetes deployments would be cleaner
-3. **Implement GitOps** - ArgoCD for better deployment tracking
-4. **Add automated testing** - Selenium for UI testing
-5. **Use Terraform modules** - More reusable infrastructure code
-6. **Implement cost alerts** - AWS Budgets from day one
+- Set up monitoring in Phase 1, not Phase 22
+- Use Helm charts from the start for cleaner Kubernetes deployments
+- Implement GitOps with ArgoCD for better deployment tracking
+- Add AWS Budgets alerts from day one to catch cost surprises early
 
 ---
 
 ## 🔮 Future Enhancements
 
-### Short Term (1-2 weeks)
+### Short Term
 - [ ] Add Helm charts for Kubernetes deployments
-- [ ] Implement blue-green deployment strategy
-- [ ] Add Slack notifications
-- [ ] Create custom Grafana dashboards
-- [ ] Add automated rollback on failure
+- [ ] Blue-green deployment strategy
+- [ ] Slack notifications alongside email
+- [ ] Automated rollback on pipeline failure
 
-### Medium Term (1-2 months)
-- [ ] Implement GitOps with ArgoCD
-- [ ] Add HashiCorp Vault for secrets management
-- [ ] Implement Istio service mesh
-- [ ] Add automated UI testing with Selenium
-- [ ] Multi-region deployment on AWS
-- [ ] Implement disaster recovery plan
+### Medium Term
+- [ ] GitOps with ArgoCD
+- [ ] HashiCorp Vault for secrets management
+- [ ] Automated UI testing with Selenium
+- [ ] Multi-region AWS deployment
 
-### Long Term (3-6 months)
+### Long Term
 - [ ] Chaos engineering with Chaos Monkey
-- [ ] Machine learning for anomaly detection
-- [ ] Cost optimization with Spot instances
-- [ ] Implement FinOps practices
-- [ ] Multi-cloud deployment (AWS + Azure)
-- [ ] Advanced observability with distributed tracing
+- [ ] Spot instance cost optimization
+- [ ] Multi-cloud deployment (AWS + GCP)
+- [ ] Distributed tracing for advanced observability
 
 ---
 
-## 📚 Resources & References
+## 📚 References
 
-### Official Documentation
 - [AWS Documentation](https://docs.aws.amazon.com/)
 - [Jenkins Documentation](https://www.jenkins.io/doc/)
 - [Kubernetes Documentation](https://kubernetes.io/docs/)
-- [Docker Documentation](https://docs.docker.com/)
-- [Terraform Documentation](https://www.terraform.io/docs)
-- [Ansible Documentation](https://docs.ansible.com/)
-
-### Tools & Plugins
-- [SonarQube Scanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner-for-jenkins/)
 - [Trivy Security Scanner](https://aquasecurity.github.io/trivy/)
-- [Nexus Repository Manager](https://help.sonatype.com/repomanager3)
 - [Prometheus](https://prometheus.io/docs/)
 - [Grafana](https://grafana.com/docs/)
-
-### Learning Resources
 - [DevOps Roadmap](https://roadmap.sh/devops)
-- [Kubernetes Tutorials](https://kubernetes.io/docs/tutorials/)
-- [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
-
